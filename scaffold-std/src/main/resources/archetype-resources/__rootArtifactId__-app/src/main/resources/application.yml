@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: ddd-frame-archetype-std-app
+  profiles:
+    active: dev
